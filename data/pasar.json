@@ -1,0 +1,21 @@
+{
+  "items": {
+    "ikan": {
+      "harga": 131
+    },
+    "padi": {
+      "harga": 114
+    },
+    "sayur": {
+      "harga": 93
+    },
+    "telur": {
+      "harga": 111
+    },
+    "kayu": {
+      "harga": 165
+    }
+  },
+  "last_update": "2025-10-26 13:31:23",
+  "event": "Diskon Panen Raya"
+}
